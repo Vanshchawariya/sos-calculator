@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="calc.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1c1c1e">
+</head>
+<body>
+
+  <div class="calculator">
+
+    <div class="display" id="display">0</div>
+
+    <div class="keys">
+      <button data-action="clear">AC</button>
+      <button data-action="negate">+/-</button>
+      <button data-action="percent">%</button>
+      <button data-action="divide">÷</button>
+
+      <button data-num="7">7</button>
+      <button data-num="8">8</button>
+      <button class="priority" data-num="9">9</button>
+      <button data-action="multiply">×</button>
+
+      <button data-num="4">4</button>
+      <button data-num="5">5</button>
+      <button data-num="6">6</button>
+      <button data-action="subtract">−</button>
+
+      <button class="priority" data-num="1">1</button>
+      <button data-num="2">2</button>
+      <button data-num="3">3</button>
+      <button data-action="add">+</button>
+
+      <button data-num="0">0</button>
+      <button data-action="decimal">.</button>
+      <button data-action="equals">=</button>
+    </div>
+
+  </div>
+  <script src="calc.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+:root {
+  --bg: #1c1c1e;
+  --display-bg: #000000;
+  --key-dark: #333333;
+  --key-mid: #4a4a4a;
+  --key-accent: #ff9500;
+  --key-accent-active: #ffb143;
+  --text: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 360px;
+  background: var(--bg);
+  border-radius: 28px;
+  padding: 20px 16px 28px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.display {
+  text-align: right;
+  color: var(--text);
+  padding: 30px 12px 20px;
+  font-size: 56px;
+  font-weight: 300;
+  overflow-x: auto;
+  white-space: nowrap;
+  min-height: 70px;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--key-dark);
+  cursor: pointer;
+  transition: filter 0.1s ease;
+}
+
+button:active {
+  filter: brightness(1.4);
+}
+
+.op {
+  background: var(--key-accent);
+  font-weight: 600;
+}
+
+.op:active {
+  background: var(--key-accent-active);
+}
+
+.fn {
+  background: var(--key-mid);
+  color: #000;
+}
+
+.zero {
+  grid-column: span 2;
+  border-radius: 35px;
+  text-align: left;
+  padding-left: 28px;
+}
+
+.priority {
+  font-size: 60px;
+  font-weight: 700;
+}
